@@ -1,0 +1,27 @@
+{
+  "name": "books-app",
+  "version": "1.0.0",
+  "description": "spa books app",
+  "keywords": [
+    "books"
+  ],
+  "license": "ISC",
+  "author": "Rustem Ganiev",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "live-server",
+    "build": "rollup -c --watch"
+  },
+  "dependencies": {
+    "on-change": "^6.0.2",
+    "rollup": "^4.59.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "eslint": "^10.0.2",
+    "globals": "^17.4.0",
+    "rollup-plugin-import-css": "^4.2.0"
+  }
+}
